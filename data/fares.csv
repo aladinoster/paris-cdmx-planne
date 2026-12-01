@@ -57,3 +57,50 @@ checked,source,direction,depart,return,kind,price_eur,cheapest_nonstop_eur,carri
 2026-11-21,kiwi,PAR-AGP,2027-05-13,2027-05-23,date,126,126,Vueling / Transavia direct,third city
 2026-11-21,kiwi,MEX-AGP,2027-05-13,2027-05-23,date,968,,Avianca / Air Europa,third city
 2026-11-21,kiwi,MEX-MAD,2027-04-13,2027-04-25,best_in_window,838,,Iberia / Avianca,third city
+2026-12-01,kiwi,PAR-MEX,2027-01-17,2027-01-27,best_in_month,931,,WestJet via Calgary / Aeromexico + Ryanair via Madrid,
+2026-12-01,kiwi,MEX-PAR,2027-01-17,2027-01-29,best_in_month,844,,Volaris / TAP via Miami+Lisbon; WestJet via Calgary,
+2026-12-01,kiwi,PAR-MEX,2027-02-19,2027-03-02,best_in_month,898,,WestJet via Calgary / Volaris + TAP,
+2026-12-01,kiwi,MEX-PAR,2027-02-01,2027-02-11,best_in_month,810,,Aeromexico / Air Europa / Iberia via Madrid,
+2026-12-01,kiwi,PAR-MEX,2027-03-01,2027-03-11,best_in_month,859,,Transavia / Aeromexico via Madrid,
+2026-12-01,kiwi,MEX-PAR,2027-03-02,2027-03-14,best_in_month,835,835,Aeromexico direct,
+2026-12-01,kiwi,PAR-MEX,2027-04-14,2027-04-25,best_in_month,1015,1015,Aeromexico direct,
+2026-12-01,kiwi,MEX-PAR,2027-04-13,2027-04-23,best_in_month,927,,Iberia via Madrid / Ryanair + Aeromexico via Milan,
+2026-12-01,kiwi,PAR-MEX,2027-05-08,2027-05-17,best_in_month,1040,,Iberia via Madrid,
+2026-12-01,kiwi,MEX-PAR,2027-05-11,2027-05-22,best_in_month,844,,Iberia via Madrid,
+2026-12-01,kiwi,PAR-MEX,2027-06-16,2027-06-27,best_in_month,1020,,Iberia via Madrid / Volaris + Air Caraibes via Cancun (return from NLU),
+2026-12-01,kiwi,MEX-PAR,2027-06-04,2027-06-16,best_in_month,1338,,Iberia via Madrid / Air France direct,
+2026-12-01,kiwi,PAR-MEX,2027-07-02,2027-07-12,best_in_month,1025,,Air Caraibes + Volaris via Cancun,
+2026-12-01,kiwi,MEX-PAR,2027-07-28,2027-08-07,best_in_month,1063,,Air Canada / Brussels Airlines via Montreal,
+2026-12-01,kiwi,MEX-PAR,2027-08-26,2027-09-07,best_in_month,886,,Air Canada / Lufthansa via Montreal and Frankfurt,
+2026-12-01,kiwi,PAR-MEX,2027-09-04,2027-09-14,best_in_month,1071,,Air Caraibes + Volaris via Cancun / Volaris + Air France via Dallas,
+2026-12-01,kiwi,MEX-PAR,2027-09-26,2027-10-06,best_in_month,807,,Air Canada / Brussels Airlines via Montreal and Toronto,
+2026-12-01,kiwi,PAR-MEX,2027-10-07,2027-10-18,best_in_month,1215,,Air France direct / Iberia via Madrid,
+2026-12-01,kiwi,MEX-PAR,2027-10-13,2027-10-25,best_in_month,908,,Air Canada via Toronto,
+2026-12-01,kiwi,PAR-MEX,2027-11-08,2027-11-17,best_in_month,1137,1137,Air France direct,
+2026-12-01,kiwi,MEX-PAR,2027-11-01,2027-11-10,best_in_month,1139,,Iberia via Madrid,
+2026-12-01,lastminute,PAR-MEX,2027-02-04,2027-02-15,fixed_dates,853,,British Airways + Iberia,2 stops out
+2026-12-01,lastminute,PAR-NYC,2027-03-18,2027-03-28,fixed_dates,507,507,Air Caraibes / French Bee direct ORY-EWR,third city
+2026-12-01,lastminute,MEX-NYC,2027-03-18,2027-03-28,fixed_dates,507,,Aeromexico,"third city; nonstop out, 1 stop back"
+2026-12-01,lastminute,PAR-MEX,2027-04-17,2027-05-02,fixed_dates,907,,British Airways / Iberia,
+2026-12-01,lastminute,MEX-PAR,2027-06-12,2027-06-27,fixed_dates,994,,Air Canada + Brussels Airlines,
+2026-12-01,lastminute,PAR-MEX,2027-10-23,2027-11-08,fixed_dates,949,,British Airways,
+2026-12-01,kiwi,PAR-BCN,2027-04-13,2027-04-21,best_in_window,63,63,Vueling direct,third city
+2026-12-01,kiwi,MEX-BCN,2027-04-26,2027-05-06,best_in_window,868,,Iberia via Madrid / Avianca via Bogota,third city
+2026-12-01,kiwi,PAR-MAD,2027-04-28,2027-05-05,best_in_window,74,74,Ryanair / Transavia direct,third city
+2026-12-01,kiwi,MEX-MAD,2027-04-28,2027-05-07,best_in_window,721,721,Iberia direct,third city
+2026-12-01,kiwi,PAR-ROM,2027-04-08,2027-04-15,best_in_window,154,154,Transavia direct,third city
+2026-12-01,kiwi,MEX-ROM,2027-04-15,2027-04-23,best_in_window,957,,Iberia via Madrid / Aeromexico direct,third city
+2026-12-01,kiwi,PAR-NYC,2027-04-22,2027-05-02,best_in_window,505,505,Iberia (operated) direct CDG-JFK,third city
+2026-12-01,kiwi,MEX-NYC,2027-04-19,2027-04-29,best_in_window,427,427,VivaAerobus direct,third city
+2026-12-01,kiwi,PAR-CUN,2027-04-01,2027-04-11,best_in_window,916,,Air Transat / Air Canada / Porter via Montreal,third city
+2026-12-01,kiwi,MEX-CUN,2027-04-11,2027-04-19,best_in_window,110,110,Volaris / VivaAerobus direct (out from NLU),third city
+2026-12-01,kiwi,PAR-BCN,2027-05-28,2027-06-04,best_in_window,68,68,Ryanair / Vueling direct,third city
+2026-12-01,kiwi,MEX-BCN,2027-05-13,2027-05-26,best_in_window,750,,Iberia via Madrid,third city
+2026-12-01,kiwi,PAR-MAD,2027-05-31,2027-06-10,best_in_window,94,94,Transavia direct,third city
+2026-12-01,kiwi,MEX-MAD,2027-05-09,2027-05-21,best_in_window,833,,Iberia direct / Avianca via Medellin,third city
+2026-12-01,kiwi,PAR-ROM,2027-05-29,2027-06-09,best_in_window,82,82,Ryanair direct BVA-FCO,third city
+2026-12-01,kiwi,MEX-ROM,2027-05-10,2027-05-18,best_in_window,968,,Iberia via Madrid / Aeromexico direct,third city
+2026-12-01,kiwi,PAR-NYC,2027-05-07,2027-05-14,best_in_window,525,,TAP via Porto / Lisbon,third city
+2026-12-01,kiwi,MEX-NYC,2027-05-11,2027-05-20,best_in_window,444,444,VivaAerobus / Aeromexico direct,third city
+2026-12-01,kiwi,PAR-CUN,2027-05-17,2027-05-24,best_in_window,748,748,Air Caraibes direct,third city
+2026-12-01,kiwi,MEX-CUN,2027-05-04,2027-05-13,best_in_window,115,115,Volaris direct (out from NLU),third city
